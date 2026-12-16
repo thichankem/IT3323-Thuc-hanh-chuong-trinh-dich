@@ -1,0 +1,4 @@
+Program Example1; (* Example 1 *)
+Var x : 10;
+Begin
+End.

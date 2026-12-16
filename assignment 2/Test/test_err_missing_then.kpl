@@ -1,0 +1,4 @@
+Program Example1;
+Begin
+  If 1 = 1 ;
+End.

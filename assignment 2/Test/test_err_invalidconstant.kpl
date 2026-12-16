@@ -1,0 +1,4 @@
+Program Example1; (* Example 1 *)
+Const c = + *;
+Begin
+End.

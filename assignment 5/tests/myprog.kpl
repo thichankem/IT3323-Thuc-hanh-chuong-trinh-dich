@@ -1,0 +1,29 @@
+Program MyProg;
+Const MaxSize = 50;
+Type Element = Integer;
+Var Arr : Array(. 50 .) of Element;
+    Count : Integer;
+
+Function SumArray(n : Integer) : Integer;
+Var i : Integer;
+    total : Integer;
+Begin
+  total := 0;
+  For i := 1 To n Do
+    total := total + Arr(.i.);
+  SumArray := total;
+End;
+
+Procedure InitArray(len : Integer);
+Var i : Integer;
+Begin
+  Count := len;
+  For i := 1 To len Do
+    Arr(.i.) := i;
+End;
+
+Begin
+  Call InitArray(10);
+  Call WRITEI(SumArray(Count));
+  Call WRITELN;
+End.

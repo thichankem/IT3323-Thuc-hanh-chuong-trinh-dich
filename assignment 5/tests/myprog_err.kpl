@@ -1,0 +1,13 @@
+Program MyProgErr;
+Var a : Integer;
+
+Procedure P;
+Var b : Integer;
+Begin
+  b := 10;
+End;
+
+Begin
+  Call P;
+  a := b; (* Error: b is local to P, not accessible in main scope *)
+End.

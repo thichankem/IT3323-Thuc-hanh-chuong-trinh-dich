@@ -1,0 +1,6 @@
+Program Example1; (* Example 1 *)
+Procedure P(10 : Integer);
+Begin
+End;
+Begin
+End.
